@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои учебные JavaScript проекты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1>JS Playground</h1>
+        <p>Коллекция моих учебных проектов, алгоритмов и экспериментов на JavaScript</p>
+    </div>
+</header>
+
+<main class="container">
+    <!-- Фильтры -->
+    <div class="filters" id="filters">
+        <button class="filter-btn active" data-category="all">Все</button>
+        <button class="filter-btn" data-category="dom">DOM и UI</button>
+        <button class="filter-btn" data-category="logic">Логика и ООП</button>
+        <button class="filter-btn" data-category="games">Мини-игры</button>
+    </div>
+
+    <!-- Сетка проектов (карточки будут добавляться через JS) -->
+    <section class="projects-grid" id="projects-grid"></section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 | Сделано для изучения JavaScript</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
