@@ -6,7 +6,7 @@ const projects = [
         category: "games",
         categoryLabel: "Мини-игры",
         demoUrl: "projects/2028/index.html",
-        codeUrl: "#"// Сюда можно вставить ссылку на GitHub
+        codeUrl: "#https://github.com/savsietov/frontend-lab.git"// Сюда можно вставить ссылку на GitHub
     }
 ];
 
