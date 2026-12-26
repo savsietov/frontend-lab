@@ -1,3 +1,4 @@
 # Настройки IntelliJ IDEA
 .idea/
 *.iml
+._.*
