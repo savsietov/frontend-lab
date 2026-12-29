@@ -7,6 +7,14 @@ const projects = [
         categoryLabel: "Мини-игры",
         demoUrl: "projects/2028/index.html",
         codeUrl: "https://github.com/savsietov/frontend-lab/tree/master/projects/2028"// Сюда можно вставить ссылку на GitHub
+    },
+    {
+        title: "Dyno",
+        description: "Клон игры, встроенной в браузер Google Chrome",
+        category: "games",
+        categoryLabel: "Мини-игры",
+        demoUrl: "projects/dyno/index.html",
+        codeUrl: "https://github.com/savsietov/frontend-lab/tree/master/projects/2028"// Сюда можно вставить ссылку на GitHub
     }
 ];
 
